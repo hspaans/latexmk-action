@@ -19,7 +19,7 @@ on:
     branches: [ "master" ]
     paths:
       - "Dockerfile"
-      - ".github/workflows/hadolint.yml"
+      - ".github/workflows/*.yml"
 
 permissions:
   contents: read
