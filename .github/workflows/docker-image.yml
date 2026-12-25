@@ -17,8 +17,7 @@ on:
       - "Dockerfile"
       - "docker-compose.test.yml"
       - "entrypoint.sh"
-      - ".github/workflows/docker-image.yml"
-      - ".github/workflows/hadolint.yml"
+      - ".github/workflows/*.yml"
   workflow_dispatch:
 
 jobs:
